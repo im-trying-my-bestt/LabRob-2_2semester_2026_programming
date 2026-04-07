@@ -1,0 +1,14 @@
+D:\programuvannya\uniproject\2 семемтр 1 курс\Практичні\Практична робота 2\bin\Debug\net8.0\Практична робота 2.exe
+D:\programuvannya\uniproject\2 семемтр 1 курс\Практичні\Практична робота 2\bin\Debug\net8.0\Практична робота 2.deps.json
+D:\programuvannya\uniproject\2 семемтр 1 курс\Практичні\Практична робота 2\bin\Debug\net8.0\Практична робота 2.runtimeconfig.json
+D:\programuvannya\uniproject\2 семемтр 1 курс\Практичні\Практична робота 2\bin\Debug\net8.0\Практична робота 2.dll
+D:\programuvannya\uniproject\2 семемтр 1 курс\Практичні\Практична робота 2\bin\Debug\net8.0\Практична робота 2.pdb
+D:\programuvannya\uniproject\2 семемтр 1 курс\Практичні\Практична робота 2\obj\Debug\net8.0\Практична робота 2.GeneratedMSBuildEditorConfig.editorconfig
+D:\programuvannya\uniproject\2 семемтр 1 курс\Практичні\Практична робота 2\obj\Debug\net8.0\Практична робота 2.AssemblyInfoInputs.cache
+D:\programuvannya\uniproject\2 семемтр 1 курс\Практичні\Практична робота 2\obj\Debug\net8.0\Практична робота 2.AssemblyInfo.cs
+D:\programuvannya\uniproject\2 семемтр 1 курс\Практичні\Практична робота 2\obj\Debug\net8.0\Практична робота 2.csproj.CoreCompileInputs.cache
+D:\programuvannya\uniproject\2 семемтр 1 курс\Практичні\Практична робота 2\obj\Debug\net8.0\Практична робота 2.dll
+D:\programuvannya\uniproject\2 семемтр 1 курс\Практичні\Практична робота 2\obj\Debug\net8.0\refint\Практична робота 2.dll
+D:\programuvannya\uniproject\2 семемтр 1 курс\Практичні\Практична робота 2\obj\Debug\net8.0\Практична робота 2.pdb
+D:\programuvannya\uniproject\2 семемтр 1 курс\Практичні\Практична робота 2\obj\Debug\net8.0\Практична робота 2.genruntimeconfig.cache
+D:\programuvannya\uniproject\2 семемтр 1 курс\Практичні\Практична робота 2\obj\Debug\net8.0\ref\Практична робота 2.dll
